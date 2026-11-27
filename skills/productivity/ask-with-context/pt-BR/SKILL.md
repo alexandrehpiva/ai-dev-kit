@@ -14,7 +14,7 @@ O agente passa horas dentro de um assunto e escreve como quem ainda está dentro
 ## O que cada item precisa ter (nesta ordem, em prosa curta)
 
 1. **O que é, em linguagem do usuário.** Sem sigla, sigla de ticket, nome de função, arquivo ou tabela sem traduzir. Se o termo veio de um documento, explique o que ele significa na prática.
-2. **Em que situação isso aparece**, com um **exemplo concreto** do que a pessoa final vê e faz ("a lojista digita o CNPJ, toca em Continuar e ..."). Um exemplo vale mais que uma definição.
+2. **Em que ponto da jornada isso aparece, contado como fluxo passo a passo.** Diga quem é a pessoa, em que tela ou momento ela está, o que ela faz, o que o sistema faz em seguida e onde a decisão muda esse caminho ("o gestor abre a caixa de mensagens, escreve o pedido e toca em Enviar → o pedido é gravado → a equipe lê com apoio de IA nesta sessão → a resposta volta para o sino dele"). Use um **exemplo concreto** do que a pessoa final vê e faz. Pergunta sobre aviso, prazo, retenção, permissão ou bloqueio sem a jornada não se entende: sempre diga **em qual momento** o aviso aparece, **qual dado** o prazo afeta e **onde** esse dado fica. Um exemplo vale mais que uma definição.
 3. **Como está hoje e por que a pergunta surgiu** (de onde veio a dúvida: um teste, uma regra antiga, uma resposta dele). Se ele já respondeu algo relacionado, **cite o que ele disse, com as palavras dele**, e diga como isso se liga.
 4. **As opções**, cada uma com o que muda para a pessoa final e para o time, e o custo/risco.
 5. **Minha recomendação**, com a razão em uma ou duas frases.
@@ -23,6 +23,7 @@ O agente passa horas dentro de um assunto e escreve como quem ainda está dentro
 
 ## Regras de escrita
 
+- **Jornada antes da pergunta.** Pedido literal do usuário (2026-11-27), depois de uma pergunta sobre "avisar que a IA lê os pedidos e guardar o histórico por 30 dias" chegar sem dizer em que momento nem de que histórico: "em qual parte da jornada ou situação você está se referindo e me explique melhor o fluxo do que aconteceria, por favor. Acrescente este meu pedido na skill /ask-with-context porque vira e mexe você faz este tipo de pergunta sem contexto nem explicação da jornada." Se o usuário precisar perguntar "em que parte da jornada?", a pergunta falhou.
 - **A resposta dele deve caber em uma palavra** ("sim", "A", "não, faça Y"): por isso a pergunta repete tudo que dá sentido a essa palavra.
 - **Nunca "sim, como recomendei" / "conforme dito acima" / "ver nota".** Repita o conteúdo. Link para um documento é complemento, nunca substituto; o que ele precisa para decidir está no texto.
 - **Rótulos são índice, não conteúdo.** Pode numerar ("1.", "2.") para ele responder por número, mas cada número abre com o assunto em uma frase completa, não com "B5" ou "Momento da criação".
@@ -41,6 +42,7 @@ O agente passa horas dentro de um assunto e escreve como quem ainda está dentro
 ## Checklist antes de enviar
 
 - [ ] Cada item se entende sem as outras mensagens e sem abrir arquivo?
+- [ ] Cada item conta a jornada passo a passo (quem, em que momento, o que acontece antes e depois) e diz onde a decisão muda o fluxo?
 - [ ] Tem exemplo do que a pessoa final vê e faz?
 - [ ] Citei o que o usuário já disse sobre isso, com as palavras dele?
 - [ ] Tem opções, recomendação com razão e efeito de cada resposta?
