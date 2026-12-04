@@ -217,6 +217,16 @@ Skills focadas em código: construir, revisar, depurar e operar sistemas.
 
 ---
 
+## ai-agent-security-guardrails
+
+**Arquivo:** `skills/engineering/ai-agent-security-guardrails/pt-BR/SKILL.md`
+
+**Descrição:** Projeta, revisa e testa a proteção de um assistente conversacional embutido em produto (chat lateral, copiloto, agente com ferramentas) contra assunto fora do tema, jailbreak, prompt injection direta e indireta, vazamento do prompt, exfiltração entre clientes (multi-tenant), abuso de custo e conteúdo impróprio. Regra central: o código decide só estrutura (tamanho, formato, taxa, esquema, permissões, escopo de dados) e a IA decide o que é linguagem (tema, ataque), sem regex nem lista de palavras. Procedimento em 8 passos (mapa do fluxo com arquivo:linha, threat model, escopo escrito, camadas de defesa, escolha do avaliador por modelo menor, plano de testes de red team, métricas, documento de opções A/B/C com UMA recomendação). Assets: catálogo de ameaças, camadas de defesa (mapa dos hooks do Claude Code para chat de produto), escolha do avaliador, comparativo de ferramentas, padrões de design, red team e datasets, formato do documento de opções, checklist e fontes com URL e data.
+
+**Quando usar:** "guardrails para o chat", "o assistente responde assunto fora do tema", "impedir prompt injection", "jailbreak", "vazou o prompt", "avaliador de tema", "LLM como juiz", "red team do chat", ou ao criar/alterar prompt de sistema, ferramenta de agente ou chat de IA exposto a usuários. Distinta de `security-verification` (segredos em repositório) e `code-review` (diff).
+
+---
+
 ## commit-guide
 
 **Arquivo:** `skills/engineering/commit-guide/pt-BR/SKILL.md` (também disponível em `en-US`)

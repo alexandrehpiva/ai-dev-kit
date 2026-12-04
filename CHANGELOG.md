@@ -9,6 +9,14 @@ Versionamento segue [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ---
 
+## [0.55.0] — 2026-12-04
+
+### Added
+
+- `engineering/ai-agent-security-guardrails`: nova skill para proteger assistentes conversacionais embutidos em produtos (fora de tema, jailbreak, prompt injection direta e indireta, vazamento do prompt, exfiltração multi-tenant, abuso de custo). Regra central: código decide estrutura; IA decide linguagem. Procedimento (mapa do fluxo, threat model, escopo escrito, camadas, avaliador por modelo menor, plano de testes, métricas) e assets `threat-catalog`, `defense-layers` (mapa dos hooks do Claude Code), `evaluator-choice`, `tools-comparison`, `design-patterns`, `red-team-testing`, `OPTIONS-DOC`, `CHECKLIST` e `sources` (URL, data de acesso e tipo de fonte; `[não confirmado]` onde não houve leitura).
+
+---
+
 ## [0.53.0] — 2026-11-21
 
 ### Added
