@@ -205,6 +205,18 @@ Skills focadas em código: construir, revisar, depurar e operar sistemas.
 
 ---
 
+## tech-lead-orchestrator
+
+**Arquivo:** `skills/engineering/tech-lead-orchestrator/pt-BR/SKILL.md`
+
+**Descrição:** Tech Lead orquestrador de entrega de recurso novo: refina o pedido como PO (pedido literal e critérios de aceite em Given-When-Then, spec no repositório), decide a arquitetura de camadas e a estrutura de pastas (com ADR, pela régua de `service-code-review`), monta a base serial do repositório com padrão de qualidade (formatter, linter, typecheck, hooks de pré-commit e commit-msg, CI, `README`, `CLAUDE.md` do repositório, specs, `.gitignore`, segredos, Conventional Commits por feature) e lança subagentes em paralelo, um worktree e uma branch por fatia vertical, com posse de arquivos e modelo escolhido por complexidade (Haiku para o mecânico especificado, Sonnet por padrão, Opus para decisão cara de reverter). Revisa cada entrega (diff, testes, atalhos proibidos, revisor independente), orquestra o merge com a suíte verde a cada fatia e fecha com relatório de evidência rastreável ao pedido. Perguntas ao dono só quando estritamente necessárias, pelo canal de origem do pedido, no formato de `ask-with-context`. Assets: ciclo de fases, refinamento, decisão de arquitetura, padrão de repositório, modelo de `CLAUDE.md`, modelo e paralelismo, worktrees e merge, briefing de subagente, ciclo de revisão, perguntas ao dono, relatório final, anti-padrões e escapes (`lifecycle.md`, `refinement.md`, `architecture-decision.md`, `repo-quality-standard.md`, `REPO-CLAUDE-MD.md`, `model-and-parallelism.md`, `worktrees-and-merge.md`, `SUBAGENT-BRIEFING.md`, `review-loop.md`, `owner-questions.md`, `FINAL-REPORT.md`, `failure-escapes.md`).
+
+**Quando usar:** é o **padrão** para construir recurso, feature, módulo ou serviço novo quando o usuário não nomeia outra skill de entrega (ex.: `dev-squad`): "cria essa feature", "constrói esse recurso", "implementa essa task completa", "lança um tech lead", "orquestra isso com subagentes", "faz esse serviço em paralelo", "desenvolve esse projeto". Em tarefa pequena aplica a escala leve (sem esquadrão). Distinta de `dev-squad` (ciclo sequencial por papéis, só quando nomeada), de `subagent-orchestration` (mecânica genérica de delegação) e de `diagnose`/`code-review` (bug e review).
+
+**Nota:** acionável também pelo agente (sem `disable-model-invocation`). Depende de `ask-with-context` (`dependencies:`); usa em prosa `subagent-orchestration`, `delegate-to-cheaper-agents`, `service-code-review`, `code-review`, `code-naming-conventions`, `architecture-docs`, `qa-e2e-testing`, `security-verification`, `commit-guide`, `context-compaction`, `session-limit-guard`, `grill-me` e `open-pr` quando disponíveis.
+
+---
+
 ## security-verification
 
 **Arquivo:** `skills/engineering/security-verification/pt-BR/SKILL.md`

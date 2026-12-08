@@ -9,6 +9,14 @@ Versionamento segue [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ---
 
+## [0.56.0] — 2026-12-08
+
+### Added
+
+- `engineering/tech-lead-orchestrator`: nova skill, padrão para construir recurso novo quando o usuário não nomeia outra skill de entrega (acionável pelo agente, sem `disable-model-invocation`; dependência hard `productivity/ask-with-context`). O Tech Lead refina o pedido como PO (pedido literal, critérios de aceite em Given-When-Then, spec no repositório), decide arquitetura de camadas e estrutura de pastas com ADR (régua de `service-code-review`), monta a base serial do repositório com padrão de qualidade (formatter, linter, typecheck, hooks de pré-commit e commit-msg, CI, `README`, `CLAUDE.md` do repositório, specs, segredos, Conventional Commits por feature) e lança subagentes em paralelo, um worktree e uma branch por fatia vertical, com posse de arquivos e modelo escolhido por complexidade (Haiku, Sonnet por padrão, Opus). Revisa cada entrega (diff, testes, atalhos proibidos, revisor independente), orquestra o merge com a suíte verde a cada fatia e fecha com relatório de evidência rastreável ao pedido. Perguntas ao dono só quando estritamente necessárias, pelo canal de origem, no formato de `ask-with-context`. Assets: `lifecycle.md`, `refinement.md`, `architecture-decision.md`, `repo-quality-standard.md`, `REPO-CLAUDE-MD.md`, `model-and-parallelism.md`, `worktrees-and-merge.md`, `SUBAGENT-BRIEFING.md`, `review-loop.md`, `owner-questions.md`, `FINAL-REPORT.md`, `failure-escapes.md`.
+
+---
+
 ## [0.55.0] — 2026-12-04
 
 ### Added
