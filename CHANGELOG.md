@@ -9,6 +9,14 @@ Versionamento segue [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ---
 
+## [0.57.0] — 2026-12-09
+
+### Added
+
+- `productivity/pause-and-resume-work`: nova skill para interromper com urgência o trabalho de um agente, sessão ou árvore de subagentes (economia de créditos, troca de modelo) sem perder trabalho, e retomar depois. Pausa: lista os agentes ativos, avisa todos de uma vez e em paralelo (recursivo), cada um termina só a edição em curso, commita o coerente no próprio worktree e escreve handoff; sem polling; quem não responde no prazo é parado à força só depois do aviso; manifesto de pausa com agente, papel, modelo, worktree, branch, hash, handoff e estado. Nunca descarta trabalho (sem reset, clean, stash), nunca apaga worktree, sem push, merge ou deploy. Retomada: confere worktree e hash contra o handoff, relança um agente novo por trabalho pausado com briefing autocontido no modelo pedido (padrão: o mais barato que sustente a tarefa), sem refazer o commitado. Tabela de decisão e checklist verificável. Assets: `PAUSE-MESSAGE.md`, `PAUSE-MANIFEST.md`, `HANDOFF-FORMAT.md`, `RESUME-BRIEFING.md`.
+
+---
+
 ## [0.56.0] — 2026-12-08
 
 ### Added

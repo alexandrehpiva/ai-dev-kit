@@ -443,6 +443,16 @@ Skills agnósticas de workflow: colaboração, planejamento e meta-trabalho.
 
 ---
 
+## pause-and-resume-work
+
+**Arquivo:** `skills/productivity/pause-and-resume-work/pt-BR/SKILL.md`
+
+**Descrição:** Pausa com urgência o trabalho de um agente, de uma sessão ou de uma árvore de subagentes sem perder nada: aviso a todos de uma vez e em paralelo (recursivo), commit do que estiver coerente, handoff por agente, parada à força só depois do aviso e manifesto de pausa (agente, papel, modelo, worktree, branch, hash, handoff, estado). Retoma de onde parou: confere worktree e hash contra cada handoff, relança um agente novo por trabalho pausado com briefing autocontido, no modelo pedido (sem pedido, o mais barato que sustente a tarefa), sem refazer o que já está commitado. Nunca descarta trabalho (sem reset, clean, stash), nunca apaga worktree, não faz push, merge nem deploy na pausa. Assets: `PAUSE-MESSAGE.md`, `PAUSE-MANIFEST.md`, `HANDOFF-FORMAT.md`, `RESUME-BRIEFING.md`.
+
+**Quando usar:** "pausa todos os agentes", "salva o trabalho e para", "pare os subagentes com handoff", "os créditos estão acabando", "retoma de onde parou", "retome os agentes pausados", "continua com um modelo mais barato". Distinta de `handoff` (uma sessão só) e de `session-recovery` (recuperar contexto após queda por limite).
+
+---
+
 ## session-limit-guard
 
 **Arquivo:** `skills/productivity/session-limit-guard/pt-BR/SKILL.md`
