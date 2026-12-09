@@ -9,6 +9,14 @@ Versionamento segue [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ---
 
+## [0.58.1] — 2026-12-09
+
+### Changed
+
+- `engineering/tech-lead-orchestrator`: o critério crítico de commit e PR passa a proibir também qualquer trailer `Co-Authored-By` (além da linha `Generated with [Claude Code]` e variantes). Ajustados `text-integrity.md`, regra 11 do `SKILL.md`, briefing de subagente (o trailer de atribuição deixa de ser pedido), hook `commit-msg`/CI em `repo-quality-standard.md` e o item de commits em `review-loop.md`.
+
+---
+
 ## [0.58.0] — 2026-12-09
 
 ### Added

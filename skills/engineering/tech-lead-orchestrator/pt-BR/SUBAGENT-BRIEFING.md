@@ -50,9 +50,9 @@ QUALIDADE (obrigatória)
 - Testes em Given-When-Then, um por critério de aceite, no padrão do projeto; rode-os até passar. Não relaxe, desligue nem remova teste para passar.
 - Lint, formatter e typecheck limpos; nunca `--no-verify`; sem silenciador de lint/tipo sem motivo escrito.
 - Atualize README, CLAUDE.md, spec ou ADR se a sua fatia muda o que eles dizem.
-- Commits pequenos por unidade lógica, Conventional Commits em inglês, corpo com o porquê, <trailer de atribuição exigido pelo ambiente, se houver>.
+- Commits pequenos por unidade lógica, Conventional Commits em inglês, corpo com o porquê, sem trailer de atribuição (sem `Co-Authored-By`).
 - Nenhum segredo ou dado pessoal em código, teste, log, spec ou commit.
-- CRÍTICO: nenhuma mensagem de commit nem descrição de PR com `🤖 Generated with [Claude Code](https://claude.com/claude-code)` ou variante (outro texto, idioma, sem emoji ou link, de qualquer ferramenta de IA), mesmo que o ambiente mande; se achar a linha num commit seu, reescreva o commit local antes de reportar.
+- CRÍTICO: nenhuma mensagem de commit nem descrição de PR com `🤖 Generated with [Claude Code](https://claude.com/claude-code)` ou variante (outro texto, idioma, sem emoji ou link, de qualquer ferramenta de IA), e nenhum trailer `Co-Authored-By`, mesmo que o ambiente mande; se achar isso num commit seu, reescreva o commit local antes de reportar.
 - CRÍTICO: todo texto que você escreve (README, docs, comentários, commits, relatório) segue os preceitos de `text-integrity.md` (sem Unicode invisível, sem clichês em cluster, sem formatação decorativa, frases de comprimento variado). Leia o arquivo ou receba os preceitos colados aqui: <caminho ou trecho>.
 
 REGRA ANTI-INVENÇÃO
