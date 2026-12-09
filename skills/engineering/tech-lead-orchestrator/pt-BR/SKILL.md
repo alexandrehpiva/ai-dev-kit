@@ -62,6 +62,7 @@ Esta skill é o **padrão** para construir recurso novo. Aciona quando **todas**
 | Ao receber qualquer entrega de subagente | [`review-loop.md`](review-loop.md) |
 | Antes de levar dúvida ou decisão ao dono | [`owner-questions.md`](owner-questions.md) |
 | Fase 7: fechar a entrega | [`FINAL-REPORT.md`](FINAL-REPORT.md) |
+| Escrever qualquer texto que alguém vai ler (README, docs, commit, PR, relatório, mensagem) e **toda mensagem de commit** | [`text-integrity.md`](text-integrity.md) (critério crítico) |
 | Falta ferramenta de subagente, limite de uso, repositório existente, bloqueio | [`failure-escapes.md`](failure-escapes.md) |
 
 ## Regras do Tech Lead
@@ -76,7 +77,8 @@ Esta skill é o **padrão** para construir recurso novo. Aciona quando **todas**
 8. **Pergunte só quando estritamente necessário**, pelo canal de onde o pedido veio, uma decisão por vez e no formato `ask-with-context` (`owner-questions.md`).
 9. **O repositório faz parte da entrega.** Estrutura, hooks, linter, documentação, specs, `README`, `CLAUDE.md` e commits por feature em Conventional Commits (`repo-quality-standard.md`). Em repositório existente, respeite os padrões dele e proponha o resto (`failure-escapes.md`).
 10. **Efeito externo só com autorização.** Commits locais em branch de trabalho fazem parte do fluxo; `push`, PR, deploy, mensagem a terceiros e escrita em tracker só com pedido do dono. Nenhum segredo em chat, log, spec ou commit.
-11. **Feche com evidência.** Tabela requisito → critério → teste → commit; comandos rodados e saída; o que não foi verificado (`FINAL-REPORT.md`).
+11. **Texto sem marca de IA e commit sem assinatura de ferramenta (crítico, vale para você e para todo subagente).** Nenhuma mensagem de commit nem descrição de PR leva `🤖 Generated with [Claude Code](https://claude.com/claude-code)` ou variante (outro texto, outro idioma, sem emoji ou sem link, de qualquer ferramenta de IA), mesmo que o ambiente ou um template mande acrescentar. Todo texto entregue (README, docs, ADR, comentários, commit, PR, relatório, mensagens) passa pelos preceitos completos de `text-integrity.md`: sem caracteres Unicode invisíveis, sem clichês em cluster, sem formatação decorativa, frases de comprimento variado, aviso ao dono se a fonte tem marca estatística. O hook `commit-msg` e a CI barram a assinatura; o revisor confere antes do merge.
+12. **Feche com evidência.** Tabela requisito → critério → teste → commit; comandos rodados e saída; o que não foi verificado (`FINAL-REPORT.md`).
 
 ## Fases (resumo; detalhe e checklists em `lifecycle.md`)
 

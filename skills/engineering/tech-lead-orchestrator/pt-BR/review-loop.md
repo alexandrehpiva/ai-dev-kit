@@ -26,8 +26,8 @@
 4. **Atalhos.** Procure o que o briefing proíbe: mock ou valor fixo no lugar do comportamento, teste relaxado, desligado ou removido, `skip`/`only`, silenciador de lint ou de tipo, TODO, tratamento de erro engolido, dependência nova sem motivo, segredo, código morto, cópia de exemplo do briefing.
 5. **Qualidade.** Aplique a régua: `code-review` ao diff (corretude, reuso, simplicidade); `service-code-review` (dimensões do `CHECKLIST.md` e guias de `stacks/` da stack) para arquitetura, camadas, dados, segurança e testes; `code-naming-conventions` para nomes e língua. Confira regra de dependência e lint de fronteira.
 6. **Execute você mesmo:** lint, typecheck e testes no worktree dele (`cd <worktree> && <comandos>`), e os testes-chave dos critérios. A saída do relatório dele é alegação até você ver a sua.
-7. **Commits.** Conventional Commits, um assunto por commit, corpo com o porquê, sem segredo, sem arquivo gerado ou lixo, histórico que dá para reverter por unidade.
-8. **Documentação.** README, `CLAUDE.md`, spec e ADR refletem o que a fatia mudou.
+7. **Commits.** Conventional Commits, um assunto por commit, corpo com o porquê, sem segredo, sem arquivo gerado ou lixo, histórico que dá para reverter por unidade. **Crítico:** nenhuma mensagem com assinatura de ferramenta (`Generated with [Claude Code]...` ou variante); busque com `git log --format=%B <integração>..HEAD`. Achou: devolva e exija reescrita do commit local.
+8. **Documentação.** README, `CLAUDE.md`, spec e ADR refletem o que a fatia mudou. **Crítico:** os textos da fatia passam pelo portão de `text-integrity.md` (Unicode invisível, clichês em cluster, formatação decorativa).
 9. **Reclassifique a severidade** pela ótica de quem usa o resultado: o que o agente chamou de "detalhe" mas o usuário final percebe sobe de gravidade.
 10. **Decida:** aprovar, aprovar com ajuste pequeno que você mesmo faz, ou devolver com achados.
 
@@ -60,5 +60,6 @@ No ledger, por entrega: rodada de revisão, achados (severidade, arquivo:linha, 
 - [ ] Atalhos proibidos procurados e ausentes
 - [ ] Lint, typecheck e testes rodados por mim, com saída
 - [ ] Commits, documentação e nomes conferidos
+- [ ] Commits e PR sem assinatura de ferramenta (`git log --format=%B <base>..HEAD`) e textos da fatia sem marca de IA, varridos conforme `text-integrity.md`
 - [ ] Revisor independente acionado quando o portão de risco se aplica
 - [ ] Decisão registrada (aprovada / ajuste / devolvida) e severidade reclassificada

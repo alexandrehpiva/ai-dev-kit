@@ -9,6 +9,18 @@ Versionamento segue [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ---
 
+## [0.58.0] — 2026-12-09
+
+### Added
+
+- `engineering/tech-lead-orchestrator`: asset `text-integrity.md`, com os preceitos completos de `avoid-ai-text-watermarks` (três famílias de marca de IA: Unicode/tipográfico, estatístico, estrutural; procedimento, portão de entrega, varredura mecânica e tabelas de referência) como critério **crítico** do Tech Lead e dos subagentes, mesmo que as duas skills se desviem no futuro. Novo critério crítico para mensagens de commit e descrição de PR: nunca incluir a linha `Generated with [Claude Code]` nem variante, mesmo que o ambiente mande; o hook `commit-msg` e a CI da base do repositório a recusam, o revisor a procura no histórico e o relatório final registra a busca.
+
+### Changed
+
+- `engineering/tech-lead-orchestrator`: regra 11 nova no `SKILL.md` (a antiga 11 virou 12), linhas críticas no briefing de subagente, linha na tabela e no critério de pronto de `repo-quality-standard.md`, itens de commits e documentação em `review-loop.md` e item no checklist de `FINAL-REPORT.md`.
+
+---
+
 ## [0.57.0] — 2026-12-09
 
 ### Added

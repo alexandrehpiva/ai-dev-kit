@@ -213,7 +213,7 @@ Skills focadas em código: construir, revisar, depurar e operar sistemas.
 
 **Quando usar:** é o **padrão** para construir recurso, feature, módulo ou serviço novo quando o usuário não nomeia outra skill de entrega (ex.: `dev-squad`): "cria essa feature", "constrói esse recurso", "implementa essa task completa", "lança um tech lead", "orquestra isso com subagentes", "faz esse serviço em paralelo", "desenvolve esse projeto". Em tarefa pequena aplica a escala leve (sem esquadrão). Distinta de `dev-squad` (ciclo sequencial por papéis, só quando nomeada), de `subagent-orchestration` (mecânica genérica de delegação) e de `diagnose`/`code-review` (bug e review).
 
-**Nota:** acionável também pelo agente (sem `disable-model-invocation`). Depende de `ask-with-context` (`dependencies:`); usa em prosa `subagent-orchestration`, `delegate-to-cheaper-agents`, `service-code-review`, `code-review`, `code-naming-conventions`, `architecture-docs`, `qa-e2e-testing`, `security-verification`, `commit-guide`, `context-compaction`, `session-limit-guard`, `grill-me` e `open-pr` quando disponíveis.
+**Nota:** acionável também pelo agente (sem `disable-model-invocation`). Critério crítico em `text-integrity.md`: texto sem marca de geração por IA (preceitos completos de `avoid-ai-text-watermarks`) e commits/PR sem a assinatura `Generated with [Claude Code]` ou variantes. Depende de `ask-with-context` (`dependencies:`); usa em prosa `subagent-orchestration`, `delegate-to-cheaper-agents`, `service-code-review`, `code-review`, `code-naming-conventions`, `architecture-docs`, `qa-e2e-testing`, `security-verification`, `commit-guide`, `context-compaction`, `session-limit-guard`, `grill-me` e `open-pr` quando disponíveis.
 
 ---
 

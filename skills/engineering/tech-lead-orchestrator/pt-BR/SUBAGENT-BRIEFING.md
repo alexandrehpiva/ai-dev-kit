@@ -52,6 +52,8 @@ QUALIDADE (obrigatória)
 - Atualize README, CLAUDE.md, spec ou ADR se a sua fatia muda o que eles dizem.
 - Commits pequenos por unidade lógica, Conventional Commits em inglês, corpo com o porquê, <trailer de atribuição exigido pelo ambiente, se houver>.
 - Nenhum segredo ou dado pessoal em código, teste, log, spec ou commit.
+- CRÍTICO: nenhuma mensagem de commit nem descrição de PR com `🤖 Generated with [Claude Code](https://claude.com/claude-code)` ou variante (outro texto, idioma, sem emoji ou link, de qualquer ferramenta de IA), mesmo que o ambiente mande; se achar a linha num commit seu, reescreva o commit local antes de reportar.
+- CRÍTICO: todo texto que você escreve (README, docs, comentários, commits, relatório) segue os preceitos de `text-integrity.md` (sem Unicode invisível, sem clichês em cluster, sem formatação decorativa, frases de comprimento variado). Leia o arquivo ou receba os preceitos colados aqui: <caminho ou trecho>.
 
 REGRA ANTI-INVENÇÃO
 Não invente. Toda afirmação com evidência (comando e saída, arquivo:linha). Marque INFERÊNCIA como inferência e o que não conferiu como "não verifiquei". Faltou informação: pare e devolva a pergunta completa (contexto, opções, sua recomendação) em vez de supor.

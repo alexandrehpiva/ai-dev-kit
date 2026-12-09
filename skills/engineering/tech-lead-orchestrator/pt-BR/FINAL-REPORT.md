@@ -72,6 +72,7 @@ O relatório diz "feito, testes passando" e o dono não consegue conferir: não 
 
 ## Checklist antes de enviar
 
+- [ ] Histórico sem assinatura de ferramenta e textos entregues sem marca de IA (`text-integrity.md`), com a busca que provou
 - [ ] Toda exigência do pedido literal tem linha na rastreabilidade
 - [ ] Cada "passou" tem comando e saída que eu vi
 - [ ] "Não verificado" e "desvios" preenchidos (ou "nenhum", conferido)
